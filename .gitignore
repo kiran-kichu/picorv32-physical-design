@@ -1,0 +1,9 @@
+runs/
+sim/
+*.log
+*.vcd
+*.fsdb
+*.out
+*.jou
+*.str
+*.tmp
