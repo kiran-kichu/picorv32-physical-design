@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/openlane/scripts/count_lvs.py", line 118, in <module>
+    failures = count_LVS_failures(args.file)
+  File "/openlane/scripts/count_lvs.py", line 36, in count_LVS_failures
+    with open(filename, "r") as cfile:
+FileNotFoundError: [Errno 2] No such file or directory: '/openlane/designs/picorv32/runs/RUN_2026.05.08_11.31.41/logs/signoff/43-picorv32.lef.lvs.json'

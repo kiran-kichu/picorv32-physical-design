@@ -1,0 +1,102 @@
+DEF read, Line 41160 (Error): Via name "-" unknown in route.
+DEF read, Line 41160 (Error): Via name "VPWR" unknown in route.
+DEF read, Line 41160 (Error): Cannot parse X coordinate.
+DEF read, Line 41160 (Error): Cannot parse Y coordinate.
+DEF read, Line 41160 (Error): Cannot parse Y coordinate.
+DEF read, Line 43406 (Error): Via name "END" unknown in route.
+DEF read, Line 43406 (Error): Via name "SPECIALNETS" unknown in route.
+DEF read, Line 43407 (Error): Via name "NETS" unknown in route.
+DEF read, Line 43407 (Error): Via name "9636" unknown in route.
+DEF read, Line 43409 (Error): Bad width in special net
+DEF read, Line 43409 (Error): Route has via name "125810" but no points!
+DEF read, Line 43409 (Error): Route has via name "442850" but no points!
+DEF read, Line 43409 (Error): Route has via name ")" but no points!
+DEF read, Line 43409 (Error): No reference point for "*" wildcard
+DEF read, Line 43410 (Error): Bad width in special net
+DEF read, Line 43410 (Error): Route has via name "125810" but no points!
+DEF read, Line 43410 (Error): Route has via name "442850" but no points!
+DEF read, Line 43410 (Error): Route has via name ")" but no points!
+DEF read, Line 43410 (Error): No reference point for "*" wildcard
+DEF read, Line 43411 (Error): Bad width in special net
+DEF read, Line 43411 (Error): Route has via name "125810" but no points!
+DEF read, Line 43411 (Error): Route has via name "449990" but no points!
+DEF read, Line 43411 (Error): Route has via name ")" but no points!
+DEF read, Line 43411 (Error): Route has via name "L1M1_PR" but no points!
+DEF read, Line 43412 (Error): Bad width in special net
+DEF read, Line 43412 (Error): Route has via name "125810" but no points!
+DEF read, Line 43412 (Error): Route has via name "449990" but no points!
+DEF read, Line 43412 (Error): Route has via name ")" but no points!
+DEF read, Line 43412 (Error): Route has via name "M1M2_PR" but no points!
+DEF read, Line 43413 (Error): Bad width in special net
+DEF read, Line 43413 (Error): Route has via name "127650" but no points!
+DEF read, Line 43413 (Error): Route has via name "442850" but no points!
+DEF read, Line 43413 (Error): Route has via name ")" but no points!
+DEF read, Line 43413 (Error): Route has via name "L1M1_PR" but no points!
+DEF read, Line 43414 (Error): Bad width in special net
+DEF read, Line 43414 (Error): Route has via name "125810" but no points!
+DEF read, Line 43414 (Error): Route has via name "442850" but no points!
+DEF read, Line 43414 (Error): Route has via name ")" but no points!
+DEF read, Line 43414 (Error): Route has via name "M1M2_PR" but no points!
+DEF read, Line 43416 (Error): Bad width in special net
+DEF read, Line 43416 (Error): Route has via name "110585" but no points!
+DEF read, Line 43416 (Error): Route has via name "450330" but no points!
+DEF read, Line 43416 (Error): Route has via name ")" but no points!
+DEF read, Line 43416 (Error): No reference point for "*" wildcard
+DEF read, Line 43417 (Error): Bad width in special net
+DEF read, Line 43417 (Error): Route has via name "110170" but no points!
+DEF read, Line 43417 (Error): Route has via name "442850" but no points!
+DEF read, Line 43417 (Error): Route has via name ")" but no points!
+DEF read, Line 43417 (Error): No reference point for "*" wildcard
+DEF read, Line 43418 (Error): Bad width in special net
+DEF read, Line 43418 (Error): Route has via name "106030" but no points!
+DEF read, Line 43418 (Error): Route has via name "448290" but no points!
+DEF read, Line 43418 (Error): Route has via name ")" but no points!
+DEF read, Line 43418 (Error): No reference point for "*" wildcard
+DEF read, Line 43419 (Error): Bad width in special net
+DEF read, Line 43419 (Error): Route has via name "110630" but no points!
+DEF read, Line 43419 (Error): Route has via name "442850" but no points!
+DEF read, Line 43419 (Error): Route has via name ")" but no points!
+DEF read, Line 43419 (Error): No reference point for "*" wildcard
+DEF read, Line 43420 (Error): Bad width in special net
+DEF read, Line 43420 (Error): Route has via name "106030" but no points!
+DEF read, Line 43420 (Error): Route has via name "448290" but no points!
+DEF read, Line 43420 (Error): Route has via name ")" but no points!
+DEF read, Line 43420 (Error): Route has via name "L1M1_PR" but no points!
+DEF read, Line 43421 (Error): Bad width in special net
+DEF read, Line 43421 (Error): Route has via name "110170" but no points!
+DEF read, Line 43421 (Error): Route has via name "442850" but no points!
+DEF read, Line 43421 (Error): Route has via name ")" but no points!
+DEF read, Line 43421 (Error): Route has via name "L1M1_PR" but no points!
+DEF read, Line 43422 (Error): Bad width in special net
+DEF read, Line 43422 (Error): Route has via name "110630" but no points!
+DEF read, Line 43422 (Error): Route has via name "450330" but no points!
+DEF read, Line 43422 (Error): Route has via name ")" but no points!
+DEF read, Line 43422 (Error): Route has via name "M1M2_PR" but no points!
+DEF read, Line 43423 (Error): Bad width in special net
+DEF read, Line 43423 (Error): Route has via name "110585" but no points!
+DEF read, Line 43423 (Error): Route has via name "450330" but no points!
+DEF read, Line 43423 (Error): Route has via name ")" but no points!
+DEF read, Line 43423 (Error): Route has via name "L1M1_PR" but no points!
+DEF read, Line 43424 (Error): Bad width in special net
+DEF read, Line 43424 (Error): Route has via name "110630" but no points!
+DEF read, Line 43424 (Error): Route has via name "442850" but no points!
+DEF read, Line 43424 (Error): Route has via name ")" but no points!
+DEF read, Line 43424 (Error): Route has via name "M1M2_PR" but no points!
+DEF read, Line 43425 (Error): Bad width in special net
+DEF read, Line 43425 (Error): Route has via name "110630" but no points!
+DEF read, Line 43425 (Error): Route has via name "448290" but no points!
+DEF read, Line 43425 (Error): Route has via name ")" but no points!
+DEF read, Line 43425 (Error): Route has via name "M1M2_PR" but no points!
+DEF read, Line 43427 (Error): Bad width in special net
+DEF read, Line 43427 (Error): Route has via name "88090" but no points!
+DEF read, Line 43427 (Error): Route has via name "385730" but no points!
+DEF read, Line 43427 (Error): Route has via name ")" but no points!
+DEF read, Line 43427 (Error): No reference point for "*" wildcard
+DEF read, Line 43428 (Error): Bad width in special net
+DEF read, Line 43428 (Error): Route has via name "88090" but no points!
+DEF read, Line 43428 (Error): Route has via name "387090" but no points!
+DEF read, Line 43428 (Error): Route has via name ")" but no points!
+DEF read, Line 43428 (Error): No reference point for "*" wildcard
+DEF read, Line 43429 (Error): Bad width in special net
+DEF Read:  Further errors will not be reported.
+DEF Read: encountered 809360 errors total.
