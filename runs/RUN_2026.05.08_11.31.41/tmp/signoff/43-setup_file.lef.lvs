@@ -1,1 +1,0 @@
-lvs {/openlane/designs/picorv32/runs/RUN_2026.05.08_11.31.41/results/signoff/picorv32.spice picorv32} {/openlane/designs/picorv32/runs/RUN_2026.05.08_11.31.41/tmp/signoff/40-picorv32.pnl.v picorv32} /home/kiran/.ciel/sky130A/libs.tech/netgen/sky130A_setup.tcl /openlane/designs/picorv32/runs/RUN_2026.05.08_11.31.41/logs/signoff/43-picorv32.lef.lvs.log -json
